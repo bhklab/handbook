@@ -14,4 +14,4 @@ You will be invited to a mandatory New Employee Orientation webinar on the Monda
 !!! warning "Photo ID Pickup Days"
     Photo ID cannot be picked up from Toronto General Hospital (TGH) on Thursdays.
 
-Once the UHN Onboarding is done, you will be connected with Katy Scott for [BHKLab Onboarding](bhklab_onboarding.md).
+Once the UHN Onboarding is done, you will be connected with lab admins for [BHKLab Onboarding](bhklab_onboarding.md).
