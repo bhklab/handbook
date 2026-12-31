@@ -32,7 +32,7 @@ Julia Nguyen, Peter Her
 
 **Exploratory Data Analysis in R**
 
-Julia Nguyen, Farnoosh Abbas Aghababazadeh, Kevin Wang, Sisira Kadambat Nair, Nikta Feizi, Michael Tran, Nasim BondarSahebi
+Julia Nguyen, Farnoosh Abbas Aghababazadeh, Kevin Wang, Sisira Kadambat Nair, Nikta Feizi, Nasim BondarSahebi
 
 **Single cell processing**
 
@@ -40,23 +40,23 @@ Almas Khan
 
 **Quantitative imaging**
 
-Katy Scott, Soolmaz Abbasi, Ruiyan Ni, Sejin Kim, Joshua Siraj
+Soolmaz Abbasi, Joshua Siraj
 
 **Medical Image Segmentation**  
 
-Joshua Siraj, Ruiyan Ni, Sejin Kim, Kaitlyn Kobayashi, Soolmaz Abbasi
+Soolmaz Abbasi, Joshua Siraj
 
 **Radiomic Analysis**  
 
-Katy Scott, Kaitlyn Kobayashi, Sejin Kim
+Soolmaz Abbasi, Joshua Siraj 
 
 **Machine-learning (ML) models**
 
-Katy Scott, Ruiyan Ni, James Bannon, Farnoosh Abbas Aghababazadeh, Nabin Bagale, Shaghayegh Reza, Kewei Ni, Soolmaz Abbasi, Joshua Siraj
+James Bannon, Farnoosh Abbas Aghababazadeh, Nabin Bagale, Shaghayegh Reza, Kewei Ni, Soolmaz Abbasi, Joshua Siraj
 
 **Deep learning**
 
-James Bannon, Katy Scott, Sejin Kim, Ruiyan Ni, Joshua Siraj, Nabin Bagale, Shaghayegh Reza
+James Bannon, Joshua Siraj, Nabin Bagale, Shaghayegh Reza
 
 **Cancer subtype analysis**
 
@@ -64,7 +64,7 @@ Foram Vyas, Nikta Feizi
 
 **R packages**
 
-Michael Tran, Sisira Kadambat Nair
+Sisira Kadambat Nair
 
 **Clinical oncology**
 
@@ -80,23 +80,23 @@ Farnoosh Abbas Aghababazadeh, Kevin Wang
 
 **Python packages**
 
-Joshua Siraj, Katy Scott, Sejin Kim
+Joshua Siraj
 
 **Cloud services (GCP)**
 
-Matthew Boccalon, Nabin Bagale, Shaghayegh Reza
+Matthew Boccalon, Nabin Bagale
 
 **ETL Pipelines (Snakemake)**
 
-Michael Tran, Nicholas Messere
+ Nicholas Messere
 
 **High Performance Computing (HPC) on H4H**
 
-Katy Scott, Michael Tran, Julia Nguyen, Sejin Kim
+Julia Nguyen, Matthew Boccalon
 
 **Version Control (Git & GitHub)**
 
-Katy Scott, Michael Tran, Matthew Boccalon
+Matthew Boccalon
 
 ### Lab Operations
 
@@ -112,11 +112,11 @@ Help with submission of grants through agency platforms, Collating documents - C
 
 **Lab Onboarding and Offboarding**
 
-Katy Scott
+Sisira Kadambat Nair and Julia Nguyen respectively.
  
 **Lab Inventory**
 
-Sisira Kadambat Nair, Katy Scott
+Sisira Kadambat Nair
 
 **Hiring**
 
@@ -137,3 +137,12 @@ Sisira Kadambat Nair (ARPA-H ADAPT), Paul Brogee (PMATCH), Kiana Jenabidehkrodi 
 ### AI tools (Blue Vest Initiative)
 
 Paresh Sharma
+
+### AI engineering
+
+Ani Gangadhar
+Caroline Ni
+
+### Patient Engagement
+
+Sisira Kadambat Nair
